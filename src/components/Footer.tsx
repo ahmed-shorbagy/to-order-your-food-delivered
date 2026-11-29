@@ -17,8 +17,10 @@ const footerLinks = [
 
 const legalLinks = [
   { name: 'سياسة الخصوصية', href: '/privacy' },
+  { name: 'شروط الاستخدام', href: '/terms' },
   { name: 'سياسة التوصيل والشحن', href: '/delivery-policy' },
   { name: 'سياسة الاسترداد والإلغاء', href: '/refund-policy' },
+  { name: 'حذف الحساب', href: '/delete-account' },
 ];
 
 export function Footer() {
