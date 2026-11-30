@@ -7,7 +7,7 @@ const mail = 'mailto:toorderegy@gmail.com?subject=Delete%20my%20To%20Order%20acc
 
 const ar: LegalText = {
   title: 'حذف حساب تو أوردر',
-  updated: 'آخر تحديث: 29 نوفمبر 2026',
+  updated: 'آخر تحديث: 30 نوفمبر 2026',
   intro: 'يمكنك حذف حسابك في "تو أوردر" وبياناتك الشخصية في أي وقت، من التطبيق مباشرة أو بطلب منا.',
   action: { label: 'اطلب حذف حسابي بالبريد', href: mail },
   sections: [
@@ -29,6 +29,12 @@ const ar: LegalText = {
       ],
     },
     {
+      heading: 'حسابات الكباتن (تطبيق كابتن تو أوردر)',
+      body: [
+        'حسابات الكباتن ينشئها فريق تو أوردر. لحذف حساب كابتن أرسل رسالة إلى toorderegy@gmail.com من البريد المسجّل بعنوان "Delete my To Order driver account"، أو اطلب ذلك من مشرفك. نحذفه خلال 7 أيام عمل بعد تسوية أي نقدية معك، ونحذف معه بياناتك الشخصية ومستنداتك وصورك وسجل مواقعك. نحتفظ فقط بسجلات التوصيلات والمبالغ بدون بيانات شخصية لأغراض المحاسبة.',
+      ],
+    },
+    {
       heading: 'ما الذي يُحذف',
       body: [
         [
@@ -46,7 +52,7 @@ const ar: LegalText = {
 
 const en: LegalText = {
   title: 'Delete your To Order account',
-  updated: 'Last updated: 29 November 2026',
+  updated: 'Last updated: 30 November 2026',
   intro: 'You can delete your To Order account and your personal data at any time, in the app or by asking us.',
   action: { label: 'Request deletion by email', href: mail },
   sections: [
@@ -65,6 +71,12 @@ const en: LegalText = {
       heading: 'Without the app',
       body: [
         'Email toorderegy@gmail.com from the email address on your account, with the subject “Delete my To Order account”, and include your registered phone number. We check that the account is yours, delete it within 7 working days at most, and reply when it is done.',
+      ],
+    },
+    {
+      heading: 'Driver accounts (To Order Driver app)',
+      body: [
+        'Driver accounts are created by the To Order team. To delete one, email toorderegy@gmail.com from the account’s email address with the subject “Delete my To Order driver account”, or ask your supervisor. We delete it within 7 working days once any cash you hold is settled, together with your personal details, documents, photos and location history. Only delivery and payment records are kept, without personal data, for accounting.',
       ],
     },
     {
