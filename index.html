@@ -30,7 +30,10 @@
 </head>
 
 <body>
-  <div id="root"></div>
+  <div id="root">
+    <!-- Shown until the app loads, so crawlers that do not run JavaScript see the credit. React replaces it on mount. -->
+    <p>Developed by <a href="https://www.devo-eg.com/">DEVO</a> Software Services</p>
+  </div>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 

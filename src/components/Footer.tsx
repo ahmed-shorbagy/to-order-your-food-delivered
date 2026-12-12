@@ -125,7 +125,7 @@ export function Footer() {
           <div className="flex flex-col items-center lg:items-end gap-1 select-none">
             <span className="text-white/30 text-[10px] uppercase tracking-[0.2em]">Developed by</span>
             <a
-              href="https://devosoftware.com"
+              href="https://www.devo-eg.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex flex-col items-center lg:items-end group cursor-pointer transition-all duration-300 hover:scale-105 active:scale-95"
