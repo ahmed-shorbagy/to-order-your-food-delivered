@@ -8,11 +8,11 @@
 
 @layer base {
   :root {
-    /* Brand colours: To Order orange (brand/build.py in the to-order repo) */
-    --primary: 17 79% 50%; /* #E4531B */
+    /* Brand colours: To Order green (brand/build.py in the to-order repo) */
+    --primary: 148 100% 27%; /* #00893F */
     --primary-foreground: 0 0% 100%;
     
-    --secondary: 15 90% 38%; /* #B8360A */
+    --secondary: 150 100% 18%; /* #005C2E */
     --secondary-foreground: 0 0% 100%;
     
     /* Core Colors */
@@ -28,7 +28,7 @@
     --muted: 30 25% 96%;
     --muted-foreground: 270 20% 40%;
     
-    --accent: 21 100% 95%; /* #FFF0E8 */
+    --accent: 143 47% 93%; /* #E6F6EC */
     --accent-foreground: 270 60% 7%;
     
     --destructive: 0 84% 60%;
@@ -36,35 +36,35 @@
     
     --border: 30 15% 90%;
     --input: 30 15% 90%;
-    --ring: 17 79% 50%;
+    --ring: 148 100% 27%;
     
     --radius: 1rem;
     
     /* Custom tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(19 100% 62%) 0%, hsl(17 79% 50%) 55%, hsl(15 90% 38%) 100%);
-    --gradient-primary-soft: linear-gradient(135deg, hsl(19 100% 62% / 0.1) 0%, hsl(15 90% 38% / 0.1) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(147 73% 44%) 0%, hsl(148 100% 27%) 55%, hsl(150 100% 18%) 100%);
+    --gradient-primary-soft: linear-gradient(135deg, hsl(147 73% 44% / 0.1) 0%, hsl(150 100% 18% / 0.1) 100%);
     --gradient-hero: linear-gradient(180deg, hsl(30 40% 98%) 0%, hsl(0 0% 100%) 100%);
     
     /* Glassmorphism */
     --glass-bg: hsl(0 0% 100% / 0.7);
     --glass-border: hsl(0 0% 100% / 0.5);
-    --glass-shadow: 0 8px 32px hsl(17 79% 50% / 0.12);
+    --glass-shadow: 0 8px 32px hsl(148 100% 27% / 0.12);
     
     /* Shadows */
     --shadow-sm: 0 2px 8px hsl(270 60% 7% / 0.04);
     --shadow-md: 0 4px 16px hsl(270 60% 7% / 0.08);
     --shadow-lg: 0 8px 32px hsl(270 60% 7% / 0.12);
-    --shadow-green: 0 8px 32px hsl(17 79% 50% / 0.28);
-    --shadow-green-lg: 0 16px 48px hsl(17 79% 50% / 0.36);
+    --shadow-green: 0 8px 32px hsl(148 100% 27% / 0.28);
+    --shadow-green-lg: 0 16px 48px hsl(148 100% 27% / 0.36);
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 17 79% 50%;
+    --sidebar-primary: 148 100% 27%;
     --sidebar-primary-foreground: 0 0% 98%;
     --sidebar-accent: 30 25% 96%;
     --sidebar-accent-foreground: 270 60% 7%;
     --sidebar-border: 30 15% 90%;
-    --sidebar-ring: 17 79% 50%;
+    --sidebar-ring: 148 100% 27%;
   }
 }
 
